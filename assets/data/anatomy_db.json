@@ -1,0 +1,46 @@
+{
+  "app_name": "MohammedBiology",
+  "mode": "offline",
+  "systems": [
+    {
+      "id": "integumentary",
+      "name_ar": "الجهاز اللحافي (الجلد وملحقاته)",
+      "name_en": "Integumentary System",
+      "summary": "يغطي الجسم ويحميه ويضم طبقات الجلد والبُنى الدقيقة الملحقة به.",
+      "structures": [
+        {
+          "id": "hair_follicle",
+          "name_ar": "بصيلة الشعرة (Hair Follicle)",
+          "level": "microscopic",
+          "region": "الأدمة (Dermis)",
+          "description": "كيس خلوي ونسيجي يحيط بجذر الشعرة ويغذي نموها عبر الحليمة الشعرية، وترتبط به العضلة ناصبة الشعرة والغدة الدهنية.",
+          "model_file": "assets/models/hair_follicle.glb"
+        },
+        {
+          "id": "nail_unit",
+          "name_ar": "وحدة الظفر (Nail Unit)",
+          "level": "microscopic",
+          "region": "نهايات الأصابع السطحية",
+          "description": "تتكوّن من صفيحة الظفر، الفراش الظفري، المصفوفة الظفرية المسؤولة عن النمو، والهليل والطيات الظفرية.",
+          "model_file": "assets/models/nail_unit.glb"
+        }
+      ]
+    },
+    {
+      "id": "skeletal",
+      "name_ar": "الجهاز الهيكلي",
+      "name_en": "Skeletal System",
+      "summary": "يشكّل الإطار الداعم للجسم ويحمي الأعضاء ويساند الحركة.",
+      "structures": [
+        {
+          "id": "coccyx",
+          "name_ar": "العُصعص (Coccyx)",
+          "level": "bone_element",
+          "region": "نهاية العمود الفقري الحوضية",
+          "description": "الجزء السفلي النهائي من العمود الفقري، ويتكوّن عادةً من 3 إلى 5 فقرات عصعصية ملتحمة أو شبه ملتحمة ويرتبط بأربطة وعضلات قاع الحوض.",
+          "model_file": "assets/models/coccyx.glb"
+        }
+      ]
+    }
+  ]
+}
